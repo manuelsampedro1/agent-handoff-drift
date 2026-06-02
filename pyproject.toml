@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-handoff-drift"
+version = "0.1.0"
+description = "Audit coding-agent handoff notes against live repository state."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Manuel Sampedro" }]
+keywords = ["ai", "agents", "handoff", "codex", "cli"]
+
+[project.scripts]
+agent-handoff-drift = "agent_handoff_drift.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
